@@ -1,2 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
 venv/
+.venv/
+env/
+
+# Local Vector Database & Saved Chat Histories
 chroma_db/
+
+# Uploaded Books & Exported Notes
+*.pdf
+*.epub
+*.docx
+*_notes.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
